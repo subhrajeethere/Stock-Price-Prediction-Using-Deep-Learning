@@ -1,0 +1,34 @@
+{
+  "model_key": "lstm",
+  "model_name": "LSTM",
+  "stock": "HDFCBANK",
+  "ticker": "HDFCBANK.NS",
+  "n_features": 66,
+  "lookback": 250,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.00018861950443028856,
+    "weight_decay": 0.0037173717478250516,
+    "batch_size": 128,
+    "dropout": 0.1,
+    "lookback": 250,
+    "hidden": 64,
+    "n_layers": 2
+  },
+  "selected_seed": 42,
+  "n_params": 72272,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

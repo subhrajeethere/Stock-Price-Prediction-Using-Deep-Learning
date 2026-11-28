@@ -1,0 +1,35 @@
+{
+  "model_key": "mamba",
+  "model_name": "Mamba",
+  "stock": "HDFCBANK",
+  "ticker": "HDFCBANK.NS",
+  "n_features": 66,
+  "lookback": 250,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.00018659959624904942,
+    "weight_decay": 1.6480446427978994e-05,
+    "batch_size": 32,
+    "dropout": 0.25,
+    "lookback": 250,
+    "d_model": 64,
+    "d_state": 16,
+    "n_layers": 1
+  },
+  "selected_seed": 2024,
+  "n_params": 42256,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

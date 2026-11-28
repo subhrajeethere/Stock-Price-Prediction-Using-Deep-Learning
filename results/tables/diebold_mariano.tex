@@ -1,0 +1,36 @@
+\begin{table}
+\caption{Diebold--Mariano tests, 1-day horizon (HLN-corrected). Negative: lower squared error than the comparison.}
+\label{tab:dm}
+\begin{tabular}{lrlrrlrr}
+\toprule
+Stock & Horizon & Model & DM vs naive & p vs naive & best model & DM vs best & p vs best \\
+\midrule
+RELIANCE & 1 & LSTM & 0.764 & 0.445 & GRU & 0.395 & 0.693 \\
+RELIANCE & 1 & GRU & 0.410 & 0.682 & GRU & NaN & NaN \\
+RELIANCE & 1 & BiLSTM & 3.722 & 0.000 & GRU & 4.524 & 0.000 \\
+RELIANCE & 1 & BiGRU & 1.636 & 0.102 & GRU & 1.694 & 0.091 \\
+RELIANCE & 1 & CNN-LSTM & 1.626 & 0.104 & GRU & 1.958 & 0.051 \\
+RELIANCE & 1 & CNN-GRU & 1.767 & 0.078 & GRU & 1.865 & 0.063 \\
+RELIANCE & 1 & TST & 2.812 & 0.005 & GRU & 4.193 & 0.000 \\
+RELIANCE & 1 & Transformer-BiLSTM & 1.335 & 0.183 & GRU & 1.939 & 0.053 \\
+RELIANCE & 1 & Transformer-BiGRU & 1.109 & 0.268 & GRU & 1.212 & 0.226 \\
+RELIANCE & 1 & Mamba & 0.828 & 0.408 & GRU & 0.454 & 0.650 \\
+RELIANCE & 1 & Attention-Mamba & 2.305 & 0.022 & GRU & 2.897 & 0.004 \\
+RELIANCE & 1 & ARIMA & 1.079 & 0.281 & GRU & 0.077 & 0.939 \\
+RELIANCE & 1 & Linear (ridge + logistic) & 2.131 & 0.034 & GRU & 1.675 & 0.095 \\
+HDFCBANK & 1 & LSTM & 0.947 & 0.344 & CNN-GRU & 0.665 & 0.506 \\
+HDFCBANK & 1 & GRU & 1.705 & 0.089 & CNN-GRU & 2.027 & 0.043 \\
+HDFCBANK & 1 & BiLSTM & 0.393 & 0.694 & CNN-GRU & -0.792 & 0.429 \\
+HDFCBANK & 1 & BiGRU & 1.005 & 0.315 & CNN-GRU & 0.775 & 0.439 \\
+HDFCBANK & 1 & CNN-LSTM & 1.261 & 0.208 & CNN-GRU & 0.710 & 0.478 \\
+HDFCBANK & 1 & CNN-GRU & 0.808 & 0.419 & CNN-GRU & NaN & NaN \\
+HDFCBANK & 1 & TST & 0.813 & 0.416 & CNN-GRU & -0.070 & 0.945 \\
+HDFCBANK & 1 & Transformer-BiLSTM & 1.310 & 0.191 & CNN-GRU & 0.360 & 0.719 \\
+HDFCBANK & 1 & Transformer-BiGRU & 1.139 & 0.255 & CNN-GRU & 0.743 & 0.458 \\
+HDFCBANK & 1 & Mamba & 2.130 & 0.034 & CNN-GRU & 2.451 & 0.015 \\
+HDFCBANK & 1 & Attention-Mamba & -0.286 & 0.775 & CNN-GRU & -0.800 & 0.424 \\
+HDFCBANK & 1 & ARIMA & 2.674 & 0.008 & CNN-GRU & 2.055 & 0.040 \\
+HDFCBANK & 1 & Linear (ridge + logistic) & 1.748 & 0.081 & CNN-GRU & 1.748 & 0.081 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,101 @@
+ONNX INT8 graph summary — TST — RELIANCE
+nodes: 227
+quantized ops: {'DynamicQuantizeLinear': 11, 'MatMulInteger': 15}
+weights by dtype: {'float32': 3487, 'int8': 340239}
+INT8 weight fraction: 0.9899
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                            19          23
+Cast                            0          15
+Concat                          8           8
+Constant                       50          50
+Div                             5           5
+DynamicQuantizeLinear           0          11
+Erf                             3           3
+Gather                         12          12
+Gemm                            4           0
+LayerNormalization              5           5
+MatMul                         15           4
+MatMulInteger                   0          15
+Mul                             6          36
+ReduceMean                      1           1
+Reshape                         6           6
+Shape                           7           7
+Slice                           1           1
+Softmax                         2           2
+Transpose                       8           8
+Unsqueeze                      15          15
+
+weights:
+                       initializer    dtype       shape  elements  bytes
+0                  input_proj.bias  float32       [128]       128    512
+1            blocks.0.norm1.weight  float32       [128]       128    512
+2              blocks.0.norm1.bias  float32       [128]       128    512
+3             blocks.0.attn.q.bias  float32       [128]       128    512
+4            blocks.0.attn.kv.bias  float32       [256]       256   1024
+5          blocks.0.attn.proj.bias  float32       [128]       128    512
+6            blocks.0.norm2.weight  float32       [128]       128    512
+7              blocks.0.norm2.bias  float32       [128]       128    512
+8              blocks.0.ffn.0.bias  float32       [256]       256   1024
+9              blocks.0.ffn.3.bias  float32       [128]       128    512
+10           blocks.1.norm1.weight  float32       [128]       128    512
+11             blocks.1.norm1.bias  float32       [128]       128    512
+12            blocks.1.attn.q.bias  float32       [128]       128    512
+13           blocks.1.attn.kv.bias  float32       [256]       256   1024
+14         blocks.1.attn.proj.bias  float32       [128]       128    512
+15           blocks.1.norm2.weight  float32       [128]       128    512
+16             blocks.1.norm2.bias  float32       [128]       128    512
+17             blocks.1.ffn.0.bias  float32       [256]       256   1024
+18             blocks.1.ffn.3.bias  float32       [128]       128    512
+19                     norm.weight  float32       [128]       128    512
+20                       norm.bias  float32       [128]       128    512
+21               head.trunk.1.bias  float32       [256]       256   1024
+22                   head.ret.bias  float32         [4]         4     16
+23                   head.dir.bias  float32         [4]         4     16
+24                 head.quant.bias  float32         [8]         8     32
+25          onnx::MatMul_234_scale  float32          []         1      4
+26     onnx::MatMul_234_zero_point     int8          []         1      1
+27      onnx::MatMul_234_quantized     int8   [66, 128]      8448   8448
+28          onnx::MatMul_238_scale  float32          []         1      4
+29     onnx::MatMul_238_zero_point     int8          []         1      1
+30      onnx::MatMul_238_quantized     int8  [128, 128]     16384  16384
+31          onnx::MatMul_241_scale  float32          []         1      4
+32     onnx::MatMul_241_zero_point     int8          []         1      1
+33      onnx::MatMul_241_quantized     int8  [128, 256]     32768  32768
+34          onnx::MatMul_245_scale  float32          []         1      4
+35     onnx::MatMul_245_zero_point     int8          []         1      1
+36      onnx::MatMul_245_quantized     int8  [128, 128]     16384  16384
+37          onnx::MatMul_246_scale  float32          []         1      4
+38     onnx::MatMul_246_zero_point     int8          []         1      1
+39      onnx::MatMul_246_quantized     int8  [128, 256]     32768  32768
+40          onnx::MatMul_247_scale  float32          []         1      4
+41     onnx::MatMul_247_zero_point     int8          []         1      1
+42      onnx::MatMul_247_quantized     int8  [256, 128]     32768  32768
+43          onnx::MatMul_248_scale  float32          []         1      4
+44     onnx::MatMul_248_zero_point     int8          []         1      1
+45      onnx::MatMul_248_quantized     int8  [128, 128]     16384  16384
+46          onnx::MatMul_251_scale  float32          []         1      4
+47     onnx::MatMul_251_zero_point     int8          []         1      1
+48      onnx::MatMul_251_quantized     int8  [128, 256]     32768  32768
+49          onnx::MatMul_255_scale  float32          []         1      4
+50     onnx::MatMul_255_zero_point     int8          []         1      1
+51      onnx::MatMul_255_quantized     int8  [128, 128]     16384  16384
+52          onnx::MatMul_256_scale  float32          []         1      4
+53     onnx::MatMul_256_zero_point     int8          []         1      1
+54      onnx::MatMul_256_quantized     int8  [128, 256]     32768  32768
+55          onnx::MatMul_257_scale  float32          []         1      4
+56     onnx::MatMul_257_zero_point     int8          []         1      1
+57      onnx::MatMul_257_quantized     int8  [256, 128]     32768  32768
+58       head.trunk.1.weight_scale  float32          []         1      4
+59  head.trunk.1.weight_zero_point     int8          []         1      1
+60   head.trunk.1.weight_quantized     int8  [256, 256]     65536  65536
+61           head.ret.weight_scale  float32          []         1      4
+62      head.ret.weight_zero_point     int8          []         1      1
+63       head.ret.weight_quantized     int8    [256, 4]      1024   1024
+64           head.dir.weight_scale  float32          []         1      4
+65      head.dir.weight_zero_point     int8          []         1      1
+66       head.dir.weight_quantized     int8    [256, 4]      1024   1024
+67         head.quant.weight_scale  float32          []         1      4
+68    head.quant.weight_zero_point     int8          []         1      1
+69     head.quant.weight_quantized     int8    [256, 8]      2048   2048

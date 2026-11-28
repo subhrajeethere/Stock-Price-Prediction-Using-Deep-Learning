@@ -1,0 +1,54 @@
+ONNX INT8 graph summary — MLP — TCS
+nodes: 88
+quantized ops: {'DynamicQuantizeLinear': 6, 'MatMulInteger': 8}
+weights by dtype: {'float32': 1048, 'int8': 2204680}
+INT8 weight fraction: 0.9995
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             5          13
+Cast                            0           8
+Concat                          1           1
+Constant                       15          15
+Div                             5           5
+DynamicQuantizeLinear           0           6
+Erf                             5           5
+Flatten                         1           1
+Gemm                            8           0
+MatMulInteger                   0           8
+Mul                            10          26
+
+weights:
+                       initializer    dtype        shape  elements    bytes
+0                      body.0.bias  float32        [512]       512     2048
+1                      body.3.bias  float32        [256]       256     1024
+2                      body.6.bias  float32        [128]       128      512
+3                      body.9.bias  float32         [64]        64      256
+4                head.trunk.1.bias  float32         [64]        64      256
+5                    head.ret.bias  float32          [4]         4       16
+6                    head.dir.bias  float32          [4]         4       16
+7                  head.quant.bias  float32          [8]         8       32
+8              body.0.weight_scale  float32           []         1        4
+9         body.0.weight_zero_point     int8           []         1        1
+10         body.0.weight_quantized     int8  [3960, 512]   2027520  2027520
+11             body.3.weight_scale  float32           []         1        4
+12        body.3.weight_zero_point     int8           []         1        1
+13         body.3.weight_quantized     int8   [512, 256]    131072   131072
+14             body.6.weight_scale  float32           []         1        4
+15        body.6.weight_zero_point     int8           []         1        1
+16         body.6.weight_quantized     int8   [256, 128]     32768    32768
+17             body.9.weight_scale  float32           []         1        4
+18        body.9.weight_zero_point     int8           []         1        1
+19         body.9.weight_quantized     int8    [128, 64]      8192     8192
+20       head.trunk.1.weight_scale  float32           []         1        4
+21  head.trunk.1.weight_zero_point     int8           []         1        1
+22   head.trunk.1.weight_quantized     int8     [64, 64]      4096     4096
+23           head.ret.weight_scale  float32           []         1        4
+24      head.ret.weight_zero_point     int8           []         1        1
+25       head.ret.weight_quantized     int8      [64, 4]       256      256
+26           head.dir.weight_scale  float32           []         1        4
+27      head.dir.weight_zero_point     int8           []         1        1
+28       head.dir.weight_quantized     int8      [64, 4]       256      256
+29         head.quant.weight_scale  float32           []         1        4
+30    head.quant.weight_zero_point     int8           []         1        1
+31     head.quant.weight_quantized     int8      [64, 8]       512      512

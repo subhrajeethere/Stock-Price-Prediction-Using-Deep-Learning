@@ -1,0 +1,38 @@
+{
+  "model_key": "cnn_lstm",
+  "model_name": "CNN-LSTM",
+  "stock": "RELIANCE",
+  "ticker": "RELIANCE.NS",
+  "n_features": 66,
+  "lookback": 250,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0008987567496638763,
+    "weight_decay": 1.7923773805060797e-05,
+    "batch_size": 128,
+    "dropout": 0.4,
+    "lookback": 250,
+    "channels": 64,
+    "kernel": 3,
+    "n_conv": 2,
+    "pool": false,
+    "hidden": 128,
+    "n_layers": 1
+  },
+  "selected_seed": 42,
+  "n_params": 142992,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

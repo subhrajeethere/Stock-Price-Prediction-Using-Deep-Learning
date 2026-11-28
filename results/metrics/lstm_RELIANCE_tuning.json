@@ -1,0 +1,17 @@
+{
+  "params": {
+    "lr": 0.00012299911772788768,
+    "weight_decay": 0.005190488036595653,
+    "batch_size": 32,
+    "dropout": 0.0,
+    "lookback": 120,
+    "hidden": 128,
+    "n_layers": 3
+  },
+  "info": {
+    "n_trials_completed": 20,
+    "n_trials_pruned": 0,
+    "best_val_loss": 1.3981215953826904,
+    "tuning_time_sec": 144.58478212356567
+  }
+}

@@ -1,0 +1,66 @@
+ONNX INT8 graph summary — CNN-GRU — RELIANCE
+nodes: 75
+quantized ops: {'DynamicQuantizeLinear': 4, 'ConvInteger': 2, 'MatMulInteger': 4}
+weights by dtype: {'float32': 50134, 'int8': 46726, 'int64': 6}
+INT8 weight fraction: 0.4824
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             1           7
+Cast                            0           6
+Concat                          3           3
+Constant                       15          15
+ConstantOfShape                 1           1
+Conv                            2           0
+ConvInteger                     0           2
+Div                             1           1
+DynamicQuantizeLinear           0           4
+Erf                             1           1
+GRU                             2           2
+Gather                          2           2
+Gemm                            4           0
+MatMulInteger                   0           4
+MaxPool                         1           1
+Mul                             2          14
+Relu                            2           2
+Reshape                         0           2
+Shape                           1           1
+Slice                           2           2
+Squeeze                         1           1
+Transpose                       3           3
+Unsqueeze                       1           1
+
+weights:
+                                      initializer    dtype         shape  elements  bytes
+0                                     conv.0.bias  float32          [64]        64    256
+1                                     conv.3.bias  float32          [64]        64    256
+2                               head.trunk.1.bias  float32          [64]        64    256
+3                                   head.ret.bias  float32           [4]         4     16
+4                                   head.dir.bias  float32           [4]         4     16
+5                                 head.quant.bias  float32           [8]         8     32
+6                                   onnx::GRU_210  float32  [1, 192, 64]     12288  49152
+7                                   onnx::GRU_211  float32  [1, 192, 64]     12288  49152
+8                                   onnx::GRU_212  float32      [1, 384]       384   1536
+9                                   onnx::GRU_230  float32  [1, 192, 64]     12288  49152
+10                                  onnx::GRU_231  float32  [1, 192, 64]     12288  49152
+11                                  onnx::GRU_232  float32      [1, 384]       384   1536
+12                            conv.0.weight_scale  float32            []         1      4
+13                       conv.0.weight_zero_point     int8            []         1      1
+14                        conv.0.weight_quantized     int8   [64, 66, 5]     21120  21120
+15  /conv/conv.0/Conv_output_0_bias_reshape_shape    int64           [3]         3     24
+16                            conv.3.weight_scale  float32            []         1      4
+17                       conv.3.weight_zero_point     int8            []         1      1
+18                        conv.3.weight_quantized     int8   [64, 64, 5]     20480  20480
+19  /conv/conv.3/Conv_output_0_bias_reshape_shape    int64           [3]         3     24
+20                      head.trunk.1.weight_scale  float32            []         1      4
+21                 head.trunk.1.weight_zero_point     int8            []         1      1
+22                  head.trunk.1.weight_quantized     int8      [64, 64]      4096   4096
+23                          head.ret.weight_scale  float32            []         1      4
+24                     head.ret.weight_zero_point     int8            []         1      1
+25                      head.ret.weight_quantized     int8       [64, 4]       256    256
+26                          head.dir.weight_scale  float32            []         1      4
+27                     head.dir.weight_zero_point     int8            []         1      1
+28                      head.dir.weight_quantized     int8       [64, 4]       256    256
+29                        head.quant.weight_scale  float32            []         1      4
+30                   head.quant.weight_zero_point     int8            []         1      1
+31                    head.quant.weight_quantized     int8       [64, 8]       512    512

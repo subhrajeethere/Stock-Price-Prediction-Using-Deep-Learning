@@ -1,0 +1,34 @@
+{
+  "model_key": "gru",
+  "model_name": "GRU",
+  "stock": "TCS",
+  "ticker": "TCS.NS",
+  "n_features": 66,
+  "lookback": 250,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0002861148856521286,
+    "weight_decay": 7.293123235252991e-05,
+    "batch_size": 128,
+    "dropout": 0.05,
+    "lookback": 250,
+    "hidden": 32,
+    "n_layers": 3
+  },
+  "selected_seed": 42,
+  "n_params": 23856,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "model_key": "tst",
+  "model_name": "TST",
+  "stock": "RELIANCE",
+  "ticker": "RELIANCE.NS",
+  "n_features": 66,
+  "lookback": 60,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0002000950622168935,
+    "weight_decay": 5.414714658140162e-06,
+    "batch_size": 32,
+    "dropout": 0.05,
+    "lookback": 60,
+    "d_model": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "ff_mult": 2
+  },
+  "selected_seed": 42,
+  "n_params": 343696,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

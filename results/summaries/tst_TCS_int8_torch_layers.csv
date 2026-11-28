@@ -1,0 +1,23 @@
+layer,type,precision,details,params
+input_proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+pos,models.PositionalEncoding,FP32,,0
+drop,dropout.Dropout,FP32,,0
+blocks.0.norm1,normalization.LayerNorm,FP32,,64
+blocks.0.attn.q._packed_params,linear.LinearPackedParams,INT8 weights,,0
+blocks.0.attn.kv._packed_params,linear.LinearPackedParams,INT8 weights,,0
+blocks.0.attn.proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+blocks.0.attn.drop,dropout.Dropout,FP32,,0
+blocks.0.drop1,dropout.Dropout,FP32,,0
+blocks.0.norm2,normalization.LayerNorm,FP32,,64
+blocks.0.ffn.0._packed_params,linear.LinearPackedParams,INT8 weights,,0
+blocks.0.ffn.1,activation.GELU,FP32,,0
+blocks.0.ffn.2,dropout.Dropout,FP32,,0
+blocks.0.ffn.3._packed_params,linear.LinearPackedParams,INT8 weights,,0
+blocks.0.drop2,dropout.Dropout,FP32,,0
+norm,normalization.LayerNorm,FP32,,64
+head.trunk.0,dropout.Dropout,FP32,,0
+head.trunk.1._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.trunk.2,activation.GELU,FP32,,0
+head.ret._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.dir._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.quant._packed_params,linear.LinearPackedParams,INT8 weights,,0

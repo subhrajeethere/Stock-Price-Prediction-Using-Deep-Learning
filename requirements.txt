@@ -1,0 +1,8 @@
+# Dashboard (Streamlit Community Cloud installs this file). No PyTorch needed:
+# the app runs the exported ONNX models with ONNX Runtime.
+streamlit>=1.40,<2
+yfinance>=0.2.50
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+onnxruntime>=1.18

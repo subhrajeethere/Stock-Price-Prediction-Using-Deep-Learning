@@ -1,0 +1,36 @@
+{
+  "model_key": "attn_mamba",
+  "model_name": "Attention-Mamba",
+  "stock": "HDFCBANK",
+  "ticker": "HDFCBANK.NS",
+  "n_features": 66,
+  "lookback": 120,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0003574712922600243,
+    "weight_decay": 0.006351221010640704,
+    "batch_size": 32,
+    "dropout": 0.05,
+    "lookback": 120,
+    "d_model": 32,
+    "d_state": 8,
+    "n_layers": 1,
+    "n_heads": 4
+  },
+  "selected_seed": 42,
+  "n_params": 24401,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

@@ -1,0 +1,43 @@
+initializer,dtype,shape,elements,bytes
+stack.input_proj.bias,float32,[64],64,256
+stack.layers.0.norm.weight,float32,[64],64,256
+stack.layers.0.mixer.A_log,float32,"[128, 16]",2048,8192
+stack.layers.0.mixer.D,float32,[128],128,512
+stack.layers.0.mixer.conv1d.bias,float32,[128],128,512
+stack.layers.0.mixer.dt_proj.bias,float32,[128],128,512
+stack.norm.weight,float32,[64],64,256
+head.trunk.1.bias,float32,[64],64,256
+head.ret.bias,float32,[4],4,16
+head.dir.bias,float32,[4],4,16
+head.quant.bias,float32,[8],8,32
+onnx::MatMul_3127_scale,float32,[],1,4
+onnx::MatMul_3127_zero_point,int8,[],1,1
+onnx::MatMul_3127_quantized,int8,"[66, 64]",4224,4224
+onnx::MatMul_3128_scale,float32,[],1,4
+onnx::MatMul_3128_zero_point,int8,[],1,1
+onnx::MatMul_3128_quantized,int8,"[64, 256]",16384,16384
+stack.layers.0.mixer.conv1d.weight_scale,float32,[],1,4
+stack.layers.0.mixer.conv1d.weight_zero_point,int8,[],1,1
+stack.layers.0.mixer.conv1d.weight_quantized,int8,"[128, 1, 4]",512,512
+/stack/layers.0/mixer/conv1d/Conv_output_0_bias_reshape_shape,int64,[3],3,24
+onnx::MatMul_3132_scale,float32,[],1,4
+onnx::MatMul_3132_zero_point,int8,[],1,1
+onnx::MatMul_3132_quantized,int8,"[128, 36]",4608,4608
+onnx::MatMul_3133_scale,float32,[],1,4
+onnx::MatMul_3133_zero_point,int8,[],1,1
+onnx::MatMul_3133_quantized,int8,"[4, 128]",512,512
+onnx::MatMul_3134_scale,float32,[],1,4
+onnx::MatMul_3134_zero_point,int8,[],1,1
+onnx::MatMul_3134_quantized,int8,"[128, 64]",8192,8192
+head.trunk.1.weight_scale,float32,[],1,4
+head.trunk.1.weight_zero_point,int8,[],1,1
+head.trunk.1.weight_quantized,int8,"[64, 64]",4096,4096
+head.ret.weight_scale,float32,[],1,4
+head.ret.weight_zero_point,int8,[],1,1
+head.ret.weight_quantized,int8,"[64, 4]",256,256
+head.dir.weight_scale,float32,[],1,4
+head.dir.weight_zero_point,int8,[],1,1
+head.dir.weight_quantized,int8,"[64, 4]",256,256
+head.quant.weight_scale,float32,[],1,4
+head.quant.weight_zero_point,int8,[],1,1
+head.quant.weight_quantized,int8,"[64, 8]",512,512

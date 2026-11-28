@@ -1,0 +1,61 @@
+ONNX INT8 graph summary — CNN-GRU — HDFCBANK
+nodes: 67
+quantized ops: {'DynamicQuantizeLinear': 3, 'ConvInteger': 1, 'MatMulInteger': 4}
+weights by dtype: {'float32': 173781, 'int8': 39557, 'int64': 3}
+INT8 weight fraction: 0.1854
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             1           6
+Cast                            0           5
+Concat                          3           3
+Constant                       15          15
+ConstantOfShape                 1           1
+Conv                            1           0
+ConvInteger                     0           1
+Div                             1           1
+DynamicQuantizeLinear           0           3
+Erf                             1           1
+GRU                             2           2
+Gather                          2           2
+Gemm                            4           0
+MatMulInteger                   0           4
+MaxPool                         1           1
+Mul                             2          12
+Relu                            1           1
+Reshape                         0           1
+Shape                           1           1
+Slice                           2           2
+Squeeze                         1           1
+Transpose                       3           3
+Unsqueeze                       1           1
+
+weights:
+                                      initializer    dtype          shape  elements   bytes
+0                                     conv.0.bias  float32           [64]        64     256
+1                               head.trunk.1.bias  float32          [128]       128     512
+2                                   head.ret.bias  float32            [4]         4      16
+3                                   head.dir.bias  float32            [4]         4      16
+4                                 head.quant.bias  float32            [8]         8      32
+5                                   onnx::GRU_206  float32   [1, 384, 64]     24576   98304
+6                                   onnx::GRU_207  float32  [1, 384, 128]     49152  196608
+7                                   onnx::GRU_208  float32       [1, 768]       768    3072
+8                                   onnx::GRU_226  float32  [1, 384, 128]     49152  196608
+9                                   onnx::GRU_227  float32  [1, 384, 128]     49152  196608
+10                                  onnx::GRU_228  float32       [1, 768]       768    3072
+11                            conv.0.weight_scale  float32             []         1       4
+12                       conv.0.weight_zero_point     int8             []         1       1
+13                        conv.0.weight_quantized     int8    [64, 66, 5]     21120   21120
+14  /conv/conv.0/Conv_output_0_bias_reshape_shape    int64            [3]         3      24
+15                      head.trunk.1.weight_scale  float32             []         1       4
+16                 head.trunk.1.weight_zero_point     int8             []         1       1
+17                  head.trunk.1.weight_quantized     int8     [128, 128]     16384   16384
+18                          head.ret.weight_scale  float32             []         1       4
+19                     head.ret.weight_zero_point     int8             []         1       1
+20                      head.ret.weight_quantized     int8       [128, 4]       512     512
+21                          head.dir.weight_scale  float32             []         1       4
+22                     head.dir.weight_zero_point     int8             []         1       1
+23                      head.dir.weight_quantized     int8       [128, 4]       512     512
+24                        head.quant.weight_scale  float32             []         1       4
+25                   head.quant.weight_zero_point     int8             []         1       1
+26                    head.quant.weight_quantized     int8       [128, 8]      1024    1024

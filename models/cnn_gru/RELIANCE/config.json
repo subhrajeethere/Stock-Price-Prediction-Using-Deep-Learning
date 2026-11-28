@@ -1,0 +1,38 @@
+{
+  "model_key": "cnn_gru",
+  "model_name": "CNN-GRU",
+  "stock": "RELIANCE",
+  "ticker": "RELIANCE.NS",
+  "n_features": 66,
+  "lookback": 120,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0011767047493456914,
+    "weight_decay": 6.211851987989093e-06,
+    "batch_size": 128,
+    "dropout": 0.15000000000000002,
+    "lookback": 120,
+    "channels": 64,
+    "kernel": 5,
+    "n_conv": 2,
+    "pool": true,
+    "hidden": 64,
+    "n_layers": 2
+  },
+  "selected_seed": 42,
+  "n_params": 96848,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

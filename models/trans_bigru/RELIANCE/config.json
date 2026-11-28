@@ -1,0 +1,38 @@
+{
+  "model_key": "trans_bigru",
+  "model_name": "Transformer-BiGRU",
+  "stock": "RELIANCE",
+  "ticker": "RELIANCE.NS",
+  "n_features": 66,
+  "lookback": 60,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0005362853964441848,
+    "weight_decay": 0.00012329098365270507,
+    "batch_size": 32,
+    "dropout": 0.0,
+    "lookback": 60,
+    "d_model": 32,
+    "n_heads": 4,
+    "n_layers": 1,
+    "ff_mult": 4,
+    "hidden": 64,
+    "rnn_layers": 2
+  },
+  "selected_seed": 42,
+  "n_params": 145616,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

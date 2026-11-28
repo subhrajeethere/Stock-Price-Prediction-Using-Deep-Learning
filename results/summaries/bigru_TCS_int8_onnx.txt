@@ -1,0 +1,46 @@
+ONNX INT8 graph summary — BiGRU — TCS
+nodes: 47
+quantized ops: {'DynamicQuantizeLinear': 2, 'MatMulInteger': 4}
+weights by dtype: {'float32': 50836, 'int8': 18436}
+INT8 weight fraction: 0.2661
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             1           5
+Cast                            0           4
+Concat                          3           3
+Constant                        9           9
+ConstantOfShape                 1           1
+Div                             1           1
+DynamicQuantizeLinear           0           2
+Erf                             1           1
+GRU                             1           1
+Gather                          3           3
+Gemm                            4           0
+MatMulInteger                   0           4
+Mul                             2          10
+Shape                           1           1
+Transpose                       1           1
+Unsqueeze                       1           1
+
+weights:
+                       initializer    dtype         shape  elements   bytes
+0                head.trunk.1.bias  float32         [128]       128     512
+1                    head.ret.bias  float32           [4]         4      16
+2                    head.dir.bias  float32           [4]         4      16
+3                  head.quant.bias  float32           [8]         8      32
+4                    onnx::GRU_215  float32      [2, 384]       768    3072
+5                    onnx::GRU_216  float32  [2, 192, 66]     25344  101376
+6                    onnx::GRU_217  float32  [2, 192, 64]     24576   98304
+7        head.trunk.1.weight_scale  float32            []         1       4
+8   head.trunk.1.weight_zero_point     int8            []         1       1
+9    head.trunk.1.weight_quantized     int8    [128, 128]     16384   16384
+10           head.ret.weight_scale  float32            []         1       4
+11      head.ret.weight_zero_point     int8            []         1       1
+12       head.ret.weight_quantized     int8      [128, 4]       512     512
+13           head.dir.weight_scale  float32            []         1       4
+14      head.dir.weight_zero_point     int8            []         1       1
+15       head.dir.weight_quantized     int8      [128, 4]       512     512
+16         head.quant.weight_scale  float32            []         1       4
+17    head.quant.weight_zero_point     int8            []         1       1
+18     head.quant.weight_quantized     int8      [128, 8]      1024    1024

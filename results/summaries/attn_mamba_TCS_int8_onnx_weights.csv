@@ -1,0 +1,72 @@
+initializer,dtype,shape,elements,bytes
+stack.input_proj.bias,float32,[32],32,128
+stack.layers.0.norm.weight,float32,[32],32,128
+stack.layers.0.mixer.A_log,float32,"[64, 8]",512,2048
+stack.layers.0.mixer.D,float32,[64],64,256
+stack.layers.0.mixer.conv1d.bias,float32,[64],64,256
+stack.layers.0.mixer.dt_proj.bias,float32,[64],64,256
+stack.norm.weight,float32,[32],32,128
+attn_block.norm1.weight,float32,[32],32,128
+attn_block.norm1.bias,float32,[32],32,128
+attn_block.attn.q.bias,float32,[32],32,128
+attn_block.attn.kv.bias,float32,[64],64,256
+attn_block.attn.proj.bias,float32,[32],32,128
+attn_block.norm2.weight,float32,[32],32,128
+attn_block.norm2.bias,float32,[32],32,128
+attn_block.ffn.0.bias,float32,[64],64,256
+attn_block.ffn.3.bias,float32,[32],32,128
+norm.weight,float32,[32],32,128
+pool_score.bias,float32,[1],1,4
+head.trunk.1.bias,float32,[64],64,256
+head.ret.bias,float32,[4],4,16
+head.dir.bias,float32,[4],4,16
+head.quant.bias,float32,[8],8,32
+onnx::MatMul_1679_scale,float32,[],1,4
+onnx::MatMul_1679_zero_point,int8,[],1,1
+onnx::MatMul_1679_quantized,int8,"[66, 32]",2112,2112
+onnx::MatMul_1680_scale,float32,[],1,4
+onnx::MatMul_1680_zero_point,int8,[],1,1
+onnx::MatMul_1680_quantized,int8,"[32, 128]",4096,4096
+stack.layers.0.mixer.conv1d.weight_scale,float32,[],1,4
+stack.layers.0.mixer.conv1d.weight_zero_point,int8,[],1,1
+stack.layers.0.mixer.conv1d.weight_quantized,int8,"[64, 1, 4]",256,256
+/stack/layers.0/mixer/conv1d/Conv_output_0_bias_reshape_shape,int64,[3],3,24
+onnx::MatMul_1684_scale,float32,[],1,4
+onnx::MatMul_1684_zero_point,int8,[],1,1
+onnx::MatMul_1684_quantized,int8,"[64, 18]",1152,1152
+onnx::MatMul_1685_scale,float32,[],1,4
+onnx::MatMul_1685_zero_point,int8,[],1,1
+onnx::MatMul_1685_quantized,int8,"[2, 64]",128,128
+onnx::MatMul_1686_scale,float32,[],1,4
+onnx::MatMul_1686_zero_point,int8,[],1,1
+onnx::MatMul_1686_quantized,int8,"[64, 32]",2048,2048
+onnx::MatMul_1687_scale,float32,[],1,4
+onnx::MatMul_1687_zero_point,int8,[],1,1
+onnx::MatMul_1687_quantized,int8,"[32, 32]",1024,1024
+onnx::MatMul_1690_scale,float32,[],1,4
+onnx::MatMul_1690_zero_point,int8,[],1,1
+onnx::MatMul_1690_quantized,int8,"[32, 64]",2048,2048
+onnx::MatMul_1694_scale,float32,[],1,4
+onnx::MatMul_1694_zero_point,int8,[],1,1
+onnx::MatMul_1694_quantized,int8,"[32, 32]",1024,1024
+onnx::MatMul_1695_scale,float32,[],1,4
+onnx::MatMul_1695_zero_point,int8,[],1,1
+onnx::MatMul_1695_quantized,int8,"[32, 64]",2048,2048
+onnx::MatMul_1696_scale,float32,[],1,4
+onnx::MatMul_1696_zero_point,int8,[],1,1
+onnx::MatMul_1696_quantized,int8,"[64, 32]",2048,2048
+onnx::MatMul_1697_scale,float32,[],1,4
+onnx::MatMul_1697_zero_point,int8,[],1,1
+onnx::MatMul_1697_quantized,int8,"[32, 1]",32,32
+head.trunk.1.weight_scale,float32,[],1,4
+head.trunk.1.weight_zero_point,int8,[],1,1
+head.trunk.1.weight_quantized,int8,"[64, 64]",4096,4096
+head.ret.weight_scale,float32,[],1,4
+head.ret.weight_zero_point,int8,[],1,1
+head.ret.weight_quantized,int8,"[64, 4]",256,256
+head.dir.weight_scale,float32,[],1,4
+head.dir.weight_zero_point,int8,[],1,1
+head.dir.weight_quantized,int8,"[64, 4]",256,256
+head.quant.weight_scale,float32,[],1,4
+head.quant.weight_zero_point,int8,[],1,1
+head.quant.weight_quantized,int8,"[64, 8]",512,512

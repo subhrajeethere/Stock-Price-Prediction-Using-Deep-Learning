@@ -1,0 +1,30 @@
+layer,type,precision,details,params
+stack.input_proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+stack.layers.0.norm,models.RMSNorm,FP32,,32
+stack.layers.0.mixer.in_proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+stack.layers.0.mixer.conv1d,conv.Conv1d,FP32,"64→64, k=4, g=64",320
+stack.layers.0.mixer.x_proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+stack.layers.0.mixer.dt_proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+stack.layers.0.mixer.out_proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+stack.layers.0.mixer.drop,dropout.Dropout,FP32,,0
+stack.norm,models.RMSNorm,FP32,,32
+attn_block.norm1,normalization.LayerNorm,FP32,,64
+attn_block.attn.q._packed_params,linear.LinearPackedParams,INT8 weights,,0
+attn_block.attn.kv._packed_params,linear.LinearPackedParams,INT8 weights,,0
+attn_block.attn.proj._packed_params,linear.LinearPackedParams,INT8 weights,,0
+attn_block.attn.drop,dropout.Dropout,FP32,,0
+attn_block.drop1,dropout.Dropout,FP32,,0
+attn_block.norm2,normalization.LayerNorm,FP32,,64
+attn_block.ffn.0._packed_params,linear.LinearPackedParams,INT8 weights,,0
+attn_block.ffn.1,activation.GELU,FP32,,0
+attn_block.ffn.2,dropout.Dropout,FP32,,0
+attn_block.ffn.3._packed_params,linear.LinearPackedParams,INT8 weights,,0
+attn_block.drop2,dropout.Dropout,FP32,,0
+norm,models.RMSNorm,FP32,,32
+pool_score._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.trunk.0,dropout.Dropout,FP32,,0
+head.trunk.1._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.trunk.2,activation.GELU,FP32,,0
+head.ret._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.dir._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.quant._packed_params,linear.LinearPackedParams,INT8 weights,,0

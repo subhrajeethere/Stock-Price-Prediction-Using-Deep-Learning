@@ -1,0 +1,60 @@
+ONNX INT8 graph summary — LSTM — HDFCBANK
+nodes: 64
+quantized ops: {'DynamicQuantizeLSTM': 2, 'DynamicQuantizeLinear': 2, 'MatMulInteger': 4}
+weights by dtype: {'float32': 1112, 'int8': 71176}
+INT8 weight fraction: 0.9846
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             1           5
+Cast                            0           4
+Concat                          3           3
+Constant                       21          21
+ConstantOfShape                 1           1
+Div                             1           1
+DynamicQuantizeLSTM             0           2
+DynamicQuantizeLinear           0           2
+Erf                             1           1
+Gather                          2           2
+Gemm                            4           0
+LSTM                            2           0
+MatMulInteger                   0           4
+Mul                             2          10
+Shape                           1           1
+Slice                           4           4
+Squeeze                         1           1
+Transpose                       1           1
+Unsqueeze                       1           1
+
+weights:
+                       initializer    dtype         shape  elements  bytes
+0                head.trunk.1.bias  float32          [64]        64    256
+1                    head.ret.bias  float32           [4]         4     16
+2                    head.dir.bias  float32           [4]         4     16
+3                  head.quant.bias  float32           [8]         8     32
+4                   onnx::LSTM_211  float32      [1, 512]       512   2048
+5                   onnx::LSTM_231  float32      [1, 512]       512   2048
+6             onnx::LSTM_209_scale  float32           [1]         1      4
+7        onnx::LSTM_209_zero_point     int8           [1]         1      1
+8             onnx::LSTM_210_scale  float32           [1]         1      4
+9        onnx::LSTM_210_zero_point     int8           [1]         1      1
+10        onnx::LSTM_209_quantized     int8  [1, 66, 256]     16896  16896
+11        onnx::LSTM_210_quantized     int8  [1, 64, 256]     16384  16384
+12            onnx::LSTM_229_scale  float32           [1]         1      4
+13       onnx::LSTM_229_zero_point     int8           [1]         1      1
+14            onnx::LSTM_230_scale  float32           [1]         1      4
+15       onnx::LSTM_230_zero_point     int8           [1]         1      1
+16        onnx::LSTM_229_quantized     int8  [1, 64, 256]     16384  16384
+17        onnx::LSTM_230_quantized     int8  [1, 64, 256]     16384  16384
+18       head.trunk.1.weight_scale  float32            []         1      4
+19  head.trunk.1.weight_zero_point     int8            []         1      1
+20   head.trunk.1.weight_quantized     int8      [64, 64]      4096   4096
+21           head.ret.weight_scale  float32            []         1      4
+22      head.ret.weight_zero_point     int8            []         1      1
+23       head.ret.weight_quantized     int8       [64, 4]       256    256
+24           head.dir.weight_scale  float32            []         1      4
+25      head.dir.weight_zero_point     int8            []         1      1
+26       head.dir.weight_quantized     int8       [64, 4]       256    256
+27         head.quant.weight_scale  float32            []         1      4
+28    head.quant.weight_zero_point     int8            []         1      1
+29     head.quant.weight_quantized     int8       [64, 8]       512    512

@@ -1,0 +1,11 @@
+layer,type,precision,details,params
+encoder.rnn._all_weight_values.0,rnn.PackedParameter,INT8 weights,,0
+encoder.rnn._all_weight_values.1,rnn.PackedParameter,INT8 weights,,0
+encoder.rnn._all_weight_values.2,rnn.PackedParameter,INT8 weights,,0
+encoder.rnn._all_weight_values.3,rnn.PackedParameter,INT8 weights,,0
+head.trunk.0,dropout.Dropout,FP32,,0
+head.trunk.1._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.trunk.2,activation.GELU,FP32,,0
+head.ret._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.dir._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.quant._packed_params,linear.LinearPackedParams,INT8 weights,,0

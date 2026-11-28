@@ -1,0 +1,33 @@
+initializer,dtype,shape,elements,bytes
+conv.0.bias,float32,[64],64,256
+conv.3.bias,float32,[64],64,256
+head.trunk.1.bias,float32,[64],64,256
+head.ret.bias,float32,[4],4,16
+head.dir.bias,float32,[4],4,16
+head.quant.bias,float32,[8],8,32
+onnx::GRU_210,float32,"[1, 192, 64]",12288,49152
+onnx::GRU_211,float32,"[1, 192, 64]",12288,49152
+onnx::GRU_212,float32,"[1, 384]",384,1536
+onnx::GRU_230,float32,"[1, 192, 64]",12288,49152
+onnx::GRU_231,float32,"[1, 192, 64]",12288,49152
+onnx::GRU_232,float32,"[1, 384]",384,1536
+conv.0.weight_scale,float32,[],1,4
+conv.0.weight_zero_point,int8,[],1,1
+conv.0.weight_quantized,int8,"[64, 66, 5]",21120,21120
+/conv/conv.0/Conv_output_0_bias_reshape_shape,int64,[3],3,24
+conv.3.weight_scale,float32,[],1,4
+conv.3.weight_zero_point,int8,[],1,1
+conv.3.weight_quantized,int8,"[64, 64, 5]",20480,20480
+/conv/conv.3/Conv_output_0_bias_reshape_shape,int64,[3],3,24
+head.trunk.1.weight_scale,float32,[],1,4
+head.trunk.1.weight_zero_point,int8,[],1,1
+head.trunk.1.weight_quantized,int8,"[64, 64]",4096,4096
+head.ret.weight_scale,float32,[],1,4
+head.ret.weight_zero_point,int8,[],1,1
+head.ret.weight_quantized,int8,"[64, 4]",256,256
+head.dir.weight_scale,float32,[],1,4
+head.dir.weight_zero_point,int8,[],1,1
+head.dir.weight_quantized,int8,"[64, 4]",256,256
+head.quant.weight_scale,float32,[],1,4
+head.quant.weight_zero_point,int8,[],1,1
+head.quant.weight_quantized,int8,"[64, 8]",512,512

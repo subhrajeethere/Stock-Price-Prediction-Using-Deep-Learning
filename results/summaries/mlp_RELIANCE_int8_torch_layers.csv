@@ -1,0 +1,19 @@
+layer,type,precision,details,params
+body.0._packed_params,linear.LinearPackedParams,INT8 weights,,0
+body.1,activation.GELU,FP32,,0
+body.2,dropout.Dropout,FP32,,0
+body.3._packed_params,linear.LinearPackedParams,INT8 weights,,0
+body.4,activation.GELU,FP32,,0
+body.5,dropout.Dropout,FP32,,0
+body.6._packed_params,linear.LinearPackedParams,INT8 weights,,0
+body.7,activation.GELU,FP32,,0
+body.8,dropout.Dropout,FP32,,0
+body.9._packed_params,linear.LinearPackedParams,INT8 weights,,0
+body.10,activation.GELU,FP32,,0
+body.11,dropout.Dropout,FP32,,0
+head.trunk.0,dropout.Dropout,FP32,,0
+head.trunk.1._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.trunk.2,activation.GELU,FP32,,0
+head.ret._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.dir._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.quant._packed_params,linear.LinearPackedParams,INT8 weights,,0

@@ -1,0 +1,77 @@
+ONNX INT8 graph summary — TST — TCS
+nodes: 141
+quantized ops: {'DynamicQuantizeLinear': 7, 'MatMulInteger': 10}
+weights by dtype: {'float32': 602, 'int8': 19530}
+INT8 weight fraction: 0.9701
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                            11          15
+Cast                            0          10
+Concat                          5           5
+Constant                       31          31
+Div                             3           3
+DynamicQuantizeLinear           0           7
+Erf                             2           2
+Gather                          7           7
+Gemm                            4           0
+LayerNormalization              3           3
+MatMul                          8           2
+MatMulInteger                   0          10
+Mul                             4          24
+ReduceMean                      1           1
+Reshape                         3           3
+Shape                           4           4
+Slice                           1           1
+Softmax                         1           1
+Transpose                       4           4
+Unsqueeze                       8           8
+
+weights:
+                       initializer    dtype      shape  elements  bytes
+0                  input_proj.bias  float32       [32]        32    128
+1            blocks.0.norm1.weight  float32       [32]        32    128
+2              blocks.0.norm1.bias  float32       [32]        32    128
+3             blocks.0.attn.q.bias  float32       [32]        32    128
+4            blocks.0.attn.kv.bias  float32       [64]        64    256
+5          blocks.0.attn.proj.bias  float32       [32]        32    128
+6            blocks.0.norm2.weight  float32       [32]        32    128
+7              blocks.0.norm2.bias  float32       [32]        32    128
+8              blocks.0.ffn.0.bias  float32      [128]       128    512
+9              blocks.0.ffn.3.bias  float32       [32]        32    128
+10                     norm.weight  float32       [32]        32    128
+11                       norm.bias  float32       [32]        32    128
+12               head.trunk.1.bias  float32       [64]        64    256
+13                   head.ret.bias  float32        [4]         4     16
+14                   head.dir.bias  float32        [4]         4     16
+15                 head.quant.bias  float32        [8]         8     32
+16          onnx::MatMul_143_scale  float32         []         1      4
+17     onnx::MatMul_143_zero_point     int8         []         1      1
+18      onnx::MatMul_143_quantized     int8   [66, 32]      2112   2112
+19          onnx::MatMul_147_scale  float32         []         1      4
+20     onnx::MatMul_147_zero_point     int8         []         1      1
+21      onnx::MatMul_147_quantized     int8   [32, 32]      1024   1024
+22          onnx::MatMul_150_scale  float32         []         1      4
+23     onnx::MatMul_150_zero_point     int8         []         1      1
+24      onnx::MatMul_150_quantized     int8   [32, 64]      2048   2048
+25          onnx::MatMul_154_scale  float32         []         1      4
+26     onnx::MatMul_154_zero_point     int8         []         1      1
+27      onnx::MatMul_154_quantized     int8   [32, 32]      1024   1024
+28          onnx::MatMul_155_scale  float32         []         1      4
+29     onnx::MatMul_155_zero_point     int8         []         1      1
+30      onnx::MatMul_155_quantized     int8  [32, 128]      4096   4096
+31          onnx::MatMul_156_scale  float32         []         1      4
+32     onnx::MatMul_156_zero_point     int8         []         1      1
+33      onnx::MatMul_156_quantized     int8  [128, 32]      4096   4096
+34       head.trunk.1.weight_scale  float32         []         1      4
+35  head.trunk.1.weight_zero_point     int8         []         1      1
+36   head.trunk.1.weight_quantized     int8   [64, 64]      4096   4096
+37           head.ret.weight_scale  float32         []         1      4
+38      head.ret.weight_zero_point     int8         []         1      1
+39       head.ret.weight_quantized     int8    [64, 4]       256    256
+40           head.dir.weight_scale  float32         []         1      4
+41      head.dir.weight_zero_point     int8         []         1      1
+42       head.dir.weight_quantized     int8    [64, 4]       256    256
+43         head.quant.weight_scale  float32         []         1      4
+44    head.quant.weight_zero_point     int8         []         1      1
+45     head.quant.weight_quantized     int8    [64, 8]       512    512

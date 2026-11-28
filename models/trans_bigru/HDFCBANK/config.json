@@ -1,0 +1,38 @@
+{
+  "model_key": "trans_bigru",
+  "model_name": "Transformer-BiGRU",
+  "stock": "HDFCBANK",
+  "ticker": "HDFCBANK.NS",
+  "n_features": 66,
+  "lookback": 120,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.00012692808692492407,
+    "weight_decay": 0.0007040760981681872,
+    "batch_size": 32,
+    "dropout": 0.25,
+    "lookback": 120,
+    "d_model": 32,
+    "n_heads": 2,
+    "n_layers": 1,
+    "ff_mult": 4,
+    "hidden": 64,
+    "rnn_layers": 1
+  },
+  "selected_seed": 42,
+  "n_params": 71120,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

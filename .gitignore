@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+# large intermediate files (keep data/raw so results are reproducible)
+data/processed/
+models/*/*/model_int8_torch.pt
+details.md

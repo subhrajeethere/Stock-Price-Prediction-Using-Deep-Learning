@@ -1,0 +1,36 @@
+{
+  "model_key": "tst",
+  "model_name": "TST",
+  "stock": "HDFCBANK",
+  "ticker": "HDFCBANK.NS",
+  "n_features": 66,
+  "lookback": 120,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.00030355233580251146,
+    "weight_decay": 9.65131956004754e-05,
+    "batch_size": 32,
+    "dropout": 0.30000000000000004,
+    "lookback": 120,
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 2,
+    "ff_mult": 4
+  },
+  "selected_seed": 42,
+  "n_params": 122960,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

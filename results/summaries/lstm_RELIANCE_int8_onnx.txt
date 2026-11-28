@@ -1,0 +1,67 @@
+ONNX INT8 graph summary — LSTM — RELIANCE
+nodes: 75
+quantized ops: {'DynamicQuantizeLSTM': 3, 'DynamicQuantizeLinear': 2, 'MatMulInteger': 4}
+weights by dtype: {'float32': 3226, 'int8': 379914}
+INT8 weight fraction: 0.9916
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             1           5
+Cast                            0           4
+Concat                          3           3
+Constant                       28          28
+ConstantOfShape                 1           1
+Div                             1           1
+DynamicQuantizeLSTM             0           3
+DynamicQuantizeLinear           0           2
+Erf                             1           1
+Gather                          2           2
+Gemm                            4           0
+LSTM                            3           0
+MatMulInteger                   0           4
+Mul                             2          10
+Shape                           1           1
+Slice                           6           6
+Squeeze                         2           2
+Transpose                       1           1
+Unsqueeze                       1           1
+
+weights:
+                       initializer    dtype          shape  elements  bytes
+0                head.trunk.1.bias  float32          [128]       128    512
+1                    head.ret.bias  float32            [4]         4     16
+2                    head.dir.bias  float32            [4]         4     16
+3                  head.quant.bias  float32            [8]         8     32
+4                   onnx::LSTM_287  float32      [1, 1024]      1024   4096
+5                   onnx::LSTM_307  float32      [1, 1024]      1024   4096
+6                   onnx::LSTM_327  float32      [1, 1024]      1024   4096
+7             onnx::LSTM_285_scale  float32            [1]         1      4
+8        onnx::LSTM_285_zero_point     int8            [1]         1      1
+9             onnx::LSTM_286_scale  float32            [1]         1      4
+10       onnx::LSTM_286_zero_point     int8            [1]         1      1
+11        onnx::LSTM_285_quantized     int8   [1, 66, 512]     33792  33792
+12        onnx::LSTM_286_quantized     int8  [1, 128, 512]     65536  65536
+13            onnx::LSTM_305_scale  float32            [1]         1      4
+14       onnx::LSTM_305_zero_point     int8            [1]         1      1
+15            onnx::LSTM_306_scale  float32            [1]         1      4
+16       onnx::LSTM_306_zero_point     int8            [1]         1      1
+17        onnx::LSTM_305_quantized     int8  [1, 128, 512]     65536  65536
+18        onnx::LSTM_306_quantized     int8  [1, 128, 512]     65536  65536
+19            onnx::LSTM_325_scale  float32            [1]         1      4
+20       onnx::LSTM_325_zero_point     int8            [1]         1      1
+21            onnx::LSTM_326_scale  float32            [1]         1      4
+22       onnx::LSTM_326_zero_point     int8            [1]         1      1
+23        onnx::LSTM_325_quantized     int8  [1, 128, 512]     65536  65536
+24        onnx::LSTM_326_quantized     int8  [1, 128, 512]     65536  65536
+25       head.trunk.1.weight_scale  float32             []         1      4
+26  head.trunk.1.weight_zero_point     int8             []         1      1
+27   head.trunk.1.weight_quantized     int8     [128, 128]     16384  16384
+28           head.ret.weight_scale  float32             []         1      4
+29      head.ret.weight_zero_point     int8             []         1      1
+30       head.ret.weight_quantized     int8       [128, 4]       512    512
+31           head.dir.weight_scale  float32             []         1      4
+32      head.dir.weight_zero_point     int8             []         1      1
+33       head.dir.weight_quantized     int8       [128, 4]       512    512
+34         head.quant.weight_scale  float32             []         1      4
+35    head.quant.weight_zero_point     int8             []         1      1
+36     head.quant.weight_quantized     int8       [128, 8]      1024   1024

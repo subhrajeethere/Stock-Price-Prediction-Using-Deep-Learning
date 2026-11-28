@@ -1,0 +1,38 @@
+{
+  "model_key": "trans_bilstm",
+  "model_name": "Transformer-BiLSTM",
+  "stock": "TCS",
+  "ticker": "TCS.NS",
+  "n_features": 66,
+  "lookback": 250,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0010336638309963722,
+    "weight_decay": 2.543577940736863e-06,
+    "batch_size": 64,
+    "dropout": 0.30000000000000004,
+    "lookback": 250,
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 2,
+    "ff_mult": 2,
+    "hidden": 32,
+    "rnn_layers": 2
+  },
+  "selected_seed": 42,
+  "n_params": 126736,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

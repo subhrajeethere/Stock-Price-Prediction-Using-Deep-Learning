@@ -1,0 +1,38 @@
+{
+  "model_key": "trans_bilstm",
+  "model_name": "Transformer-BiLSTM",
+  "stock": "RELIANCE",
+  "ticker": "RELIANCE.NS",
+  "n_features": 66,
+  "lookback": 60,
+  "horizons": [
+    1,
+    5,
+    21,
+    63
+  ],
+  "params": {
+    "lr": 0.0012917628514532088,
+    "weight_decay": 0.0002047927506146282,
+    "batch_size": 128,
+    "dropout": 0.25,
+    "lookback": 60,
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 1,
+    "ff_mult": 4,
+    "hidden": 32,
+    "rnn_layers": 1
+  },
+  "selected_seed": 42,
+  "n_params": 84688,
+  "feature_set": "full",
+  "train_period": [
+    "2010-01-25",
+    "2021-08-16"
+  ],
+  "test_period": [
+    "2024-08-13",
+    "2026-07-30"
+  ]
+}

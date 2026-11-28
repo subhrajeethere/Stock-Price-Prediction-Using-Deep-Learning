@@ -1,0 +1,16 @@
+layer,type,precision,details,params
+conv.0,conv.Conv1d,FP32,"66→32, k=5, g=1",10592
+conv.1,activation.ReLU,FP32,,0
+conv.2,dropout.Dropout,FP32,,0
+conv.3,conv.Conv1d,FP32,"32→32, k=5, g=1",5152
+conv.4,activation.ReLU,FP32,,0
+conv.5,dropout.Dropout,FP32,,0
+conv.6,pooling.MaxPool1d,FP32,,0
+encoder.rnn._all_weight_values.0,rnn.PackedParameter,INT8 weights,,0
+encoder.rnn._all_weight_values.1,rnn.PackedParameter,INT8 weights,,0
+head.trunk.0,dropout.Dropout,FP32,,0
+head.trunk.1._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.trunk.2,activation.GELU,FP32,,0
+head.ret._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.dir._packed_params,linear.LinearPackedParams,INT8 weights,,0
+head.quant._packed_params,linear.LinearPackedParams,INT8 weights,,0

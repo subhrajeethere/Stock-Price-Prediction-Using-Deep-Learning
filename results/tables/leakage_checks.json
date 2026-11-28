@@ -1,0 +1,44 @@
+{
+  "RELIANCE": {
+    "messages": [
+      "cutoff 2014-05-20: 66 features, max |diff| = 0.00e+00 -> OK",
+      "cutoff 2018-07-12: 66 features, max |diff| = 0.00e+00 -> OK",
+      "cutoff 2022-09-05: 66 features, max |diff| = 0.00e+00 -> OK",
+      "cutoff 2026-10-29: 66 features, max |diff| = 0.00e+00 -> OK",
+      "Split order OK (purge 63 trading days): last train target 2021-11-17 < first val anchor 2021-11-18; last val target 2024-08-12 < first test anchor 2024-08-13",
+      "Scalers and direction thresholds fitted on training rows only (up to 2021-08-16): OK",
+      "Input windows end at the anchor date; targets are returns to t+h: OK",
+      "Samples: train=2850, val=611, test=485",
+      "Shuffled-label sanity (logistic, 10 permutations): real=47.63% | shuffled mean=50.02% (range 48.0\u201352.4%) | majority class=50.31%"
+    ],
+    "shuffled_label_sanity": {
+      "real_labels": 0.4762886597938144,
+      "shuffled_labels": 0.5002061855670104,
+      "shuffled_min": 0.48041237113402063,
+      "shuffled_max": 0.5237113402061856,
+      "test_up_share": 0.49690721649484537,
+      "majority_class_acc": 0.5030927835051546
+    }
+  },
+  "HDFCBANK": {
+    "messages": [
+      "cutoff 2014-05-20: 66 features, max |diff| = 0.00e+00 -> OK",
+      "cutoff 2018-07-12: 66 features, max |diff| = 0.00e+00 -> OK",
+      "cutoff 2022-09-05: 66 features, max |diff| = 0.00e+00 -> OK",
+      "cutoff 2026-10-29: 66 features, max |diff| = 0.00e+00 -> OK",
+      "Split order OK (purge 63 trading days): last train target 2021-11-17 < first val anchor 2021-11-18; last val target 2024-08-12 < first test anchor 2024-08-13",
+      "Scalers and direction thresholds fitted on training rows only (up to 2021-08-16): OK",
+      "Input windows end at the anchor date; targets are returns to t+h: OK",
+      "Samples: train=2850, val=611, test=485",
+      "Shuffled-label sanity (logistic, 10 permutations): real=46.39% | shuffled mean=49.38% (range 47.4\u201352.4%) | majority class=51.96%"
+    ],
+    "shuffled_label_sanity": {
+      "real_labels": 0.4639175257731959,
+      "shuffled_labels": 0.49381443298969074,
+      "shuffled_min": 0.4742268041237113,
+      "shuffled_max": 0.5237113402061856,
+      "test_up_share": 0.48041237113402063,
+      "majority_class_acc": 0.5195876288659793
+    }
+  }
+}

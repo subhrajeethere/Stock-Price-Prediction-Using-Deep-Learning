@@ -1,0 +1,31 @@
+initializer,dtype,shape,elements,bytes
+head.trunk.1.bias,float32,[128],128,512
+head.ret.bias,float32,[4],4,16
+head.dir.bias,float32,[4],4,16
+head.quant.bias,float32,[8],8,32
+onnx::LSTM_368,float32,"[2, 512]",1024,4096
+onnx::LSTM_411,float32,"[2, 512]",1024,4096
+onnx::LSTM_369_scale,float32,[2],2,8
+onnx::LSTM_369_zero_point,int8,[2],2,2
+onnx::LSTM_370_scale,float32,[2],2,8
+onnx::LSTM_370_zero_point,int8,[2],2,2
+onnx::LSTM_369_quantized,int8,"[2, 66, 256]",33792,33792
+onnx::LSTM_370_quantized,int8,"[2, 64, 256]",32768,32768
+onnx::LSTM_412_scale,float32,[2],2,8
+onnx::LSTM_412_zero_point,int8,[2],2,2
+onnx::LSTM_413_scale,float32,[2],2,8
+onnx::LSTM_413_zero_point,int8,[2],2,2
+onnx::LSTM_412_quantized,int8,"[2, 128, 256]",65536,65536
+onnx::LSTM_413_quantized,int8,"[2, 64, 256]",32768,32768
+head.trunk.1.weight_scale,float32,[],1,4
+head.trunk.1.weight_zero_point,int8,[],1,1
+head.trunk.1.weight_quantized,int8,"[128, 128]",16384,16384
+head.ret.weight_scale,float32,[],1,4
+head.ret.weight_zero_point,int8,[],1,1
+head.ret.weight_quantized,int8,"[128, 4]",512,512
+head.dir.weight_scale,float32,[],1,4
+head.dir.weight_zero_point,int8,[],1,1
+head.dir.weight_quantized,int8,"[128, 4]",512,512
+head.quant.weight_scale,float32,[],1,4
+head.quant.weight_zero_point,int8,[],1,1
+head.quant.weight_quantized,int8,"[128, 8]",1024,1024

@@ -1,0 +1,54 @@
+ONNX INT8 graph summary — GRU — TCS
+nodes: 63
+quantized ops: {'DynamicQuantizeLinear': 2, 'MatMulInteger': 4}
+weights by dtype: {'float32': 22324, 'int8': 1540}
+INT8 weight fraction: 0.0645
+
+op counts:
+                       FP32 graph  INT8 graph
+Add                             1           5
+Cast                            0           4
+Concat                          3           3
+Constant                       19          19
+ConstantOfShape                 1           1
+Div                             1           1
+DynamicQuantizeLinear           0           2
+Erf                             1           1
+GRU                             3           3
+Gather                          2           2
+Gemm                            4           0
+MatMulInteger                   0           4
+Mul                             2          10
+Shape                           1           1
+Slice                           3           3
+Squeeze                         2           2
+Transpose                       1           1
+Unsqueeze                       1           1
+
+weights:
+                       initializer    dtype        shape  elements  bytes
+0                head.trunk.1.bias  float32         [32]        32    128
+1                    head.ret.bias  float32          [4]         4     16
+2                    head.dir.bias  float32          [4]         4     16
+3                  head.quant.bias  float32          [8]         8     32
+4                    onnx::GRU_270  float32  [1, 96, 66]      6336  25344
+5                    onnx::GRU_271  float32  [1, 96, 32]      3072  12288
+6                    onnx::GRU_272  float32     [1, 192]       192    768
+7                    onnx::GRU_290  float32  [1, 96, 32]      3072  12288
+8                    onnx::GRU_291  float32  [1, 96, 32]      3072  12288
+9                    onnx::GRU_292  float32     [1, 192]       192    768
+10                   onnx::GRU_310  float32  [1, 96, 32]      3072  12288
+11                   onnx::GRU_311  float32  [1, 96, 32]      3072  12288
+12                   onnx::GRU_312  float32     [1, 192]       192    768
+13       head.trunk.1.weight_scale  float32           []         1      4
+14  head.trunk.1.weight_zero_point     int8           []         1      1
+15   head.trunk.1.weight_quantized     int8     [32, 32]      1024   1024
+16           head.ret.weight_scale  float32           []         1      4
+17      head.ret.weight_zero_point     int8           []         1      1
+18       head.ret.weight_quantized     int8      [32, 4]       128    128
+19           head.dir.weight_scale  float32           []         1      4
+20      head.dir.weight_zero_point     int8           []         1      1
+21       head.dir.weight_quantized     int8      [32, 4]       128    128
+22         head.quant.weight_scale  float32           []         1      4
+23    head.quant.weight_zero_point     int8           []         1      1
+24     head.quant.weight_quantized     int8      [32, 8]       256    256
